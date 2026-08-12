@@ -63,14 +63,14 @@ def main() -> None:
     positive=RUNS/"positive"; extract(TASK/"输入数据包.zip",positive); path=positive/"input_data/incidents.csv"
     with path.open(encoding="utf-8",newline="") as handle: rows=list(csv.DictReader(handle))
     for row in rows:
-        if row["incident_id"]=="INC-202": row["body"]="The serving x509 certificate expires before the next maintenance window"
+        if row["incident_id"]=="INC-204": row["region"]="eu-west"
     with path.open("w",encoding="utf-8",newline="") as handle:
         writer=csv.DictWriter(handle,fieldnames=list(rows[0]),lineterminator="\n"); writer.writeheader(); writer.writerows(rows)
     completed=build(positive/"input_data",positive/"output","incident_positive")
     if completed.returncode: raise AssertionError(completed.stdout+completed.stderr)
     review=(positive/"output/results/search_review.csv").read_text(encoding="utf-8")
-    if "REQ-TLS" not in review or "INC-202" not in review or normalized(positive/"output/results/search_review.csv")==normalized(expected/"results/search_review.csv"): raise AssertionError("positive text change had no effect")
-    (EVIDENCE/"positive-case.json").write_text(json.dumps({"mutation":"INC-202正文补入x509同类词","candidate_review_changed":True,"behavior_changed":True},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if "REQ-TLS" not in review or "INC-204,t,t,t,t,t,t,t" not in review or normalized(positive/"output/results/search_review.csv")==normalized(expected/"results/search_review.csv"): raise AssertionError("positive region change had no effect")
+    (EVIDENCE/"positive-case.json").write_text(json.dumps({"mutation":"INC-204地域从ap-south改为eu-west","region_gate_changed":True,"behavior_changed":True},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
     negative=RUNS/"negative"; extract(TASK/"输入数据包.zip",negative); path=negative/"input_data/search_terms.csv"; lines=path.read_text(encoding="utf-8").splitlines(); path.write_text("\n".join(lines+[lines[1]])+"\n",encoding="utf-8")
     output=negative/"output"; output.mkdir(); (output/"stale.txt").write_text("stale",encoding="utf-8")

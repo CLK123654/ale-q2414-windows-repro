@@ -1,0 +1,50 @@
+{
+  "skill": "humanizer-zh",
+  "result": "PASS",
+  "reviewed_scopes": [
+    "任务名称",
+    "任务概要",
+    "任务prompt",
+    "关键动作",
+    "评分表",
+    "环境依赖",
+    "软件步骤",
+    "输入材料中的自然语言",
+    "Reference中的用户可见文字",
+    "关键标准答案工作簿全部自然语言",
+    "任务规格工作簿全部自然语言"
+  ],
+  "scores": {
+    "直接性": 9,
+    "节奏": 9,
+    "信任度": 10,
+    "真实性": 10,
+    "精炼度": 9,
+    "total": 47
+  },
+  "minimum_total": 45,
+  "notes": [
+    "标题改为值班事件检索队列整理，直接对应当班负责人消费的结果，没有带权检索、可解释判词、审计等名词堆叠。",
+    "Prompt从值班组挑选调查事件的日常流程进入，没有输入包提供式开场、固定事件数、固定请求数、自动测试或逐字节验收口吻。",
+    "任务只要求对全文命中的候选解释关系条件，不再强制每个请求与全部事件配对，也没有为反例列表服务的门槛矩阵。",
+    "数据库职责明确，Python仅装载和导出；索引材料只说明现有GIN定义，没有用关闭顺序扫描偏好夸大生产计划。",
+    "与当前批次标题交叉复读，未采用交接、审查、退场、冲突处理等高频后缀；未发现伪引用、无来源资源数字、SRE包装或推理断裂。"
+  ],
+  "reviewed_artifacts_sha256": {
+    "任务名称.txt": "3c7ec4a3f595733d6651f75d31e6f0e836798d8ea48f0a701f9fff6ff652bb0d",
+    "任务概要.txt": "46929419637d52e3b71dd625c8289cab80ea93a4d41c65b8752657179bdd6e8e",
+    "任务prompt.txt": "0bd6e67967da5d0a5f1dbe377e10e01a3db5c6bdb62c9d741d79ced90953a6ce",
+    "关键动作.txt": "a0027cf2cc204c10dde51c80dd7cc42bae386260880254399fefae00ba06cc91",
+    "评分表.txt": "389c4d3756c49b647b93c8ace867104a7a32bfcabeb624c37d325c6718f914dc",
+    "环境依赖.txt": "e8cfa2f0d15b516b0f8e92c6dc255d99d9abc0b888ae48b27ca14030b53ca115",
+    "相关专业软件的关键步骤.txt": "9df8be74069f87fbbcf871eae5fd5ff766260fc2c5cfd9a2207d60d29cc61d8a",
+    "task_fields.json": "4dbe77e8491cfa0ac949d3dcd899eeec0ebfe49800b6b3cf0aa6856711ef8fcd",
+    "输入数据包.zip": "c257d6995c9ca77b367638aece5c84cec00795b333fa28b9c5659e775b58fa5a",
+    "reference.zip": "2a83facdd7081d91a670451cd4310e7059e2d0b1abbcce527e9bd71edd8d2683",
+    "关键标准答案.xlsx": "799401987718a1cf3bf4fdf833e3eb280eba03ca22300e054ab5547e53ede355",
+    "任务规格转化.xlsx": "9550deed95ec2863c9c514faaa86fe520eece602f6c2f6f5ad8569276b6e7901",
+    "ALE-专家数据作业表_q2414.csv": "0648afda535b917022fd71da7506f4e8bdbeadc55e482087026f96f2e2a9a7fe"
+  },
+  "online_ai_field_used_as_conclusion": false,
+  "reviewed_on": "2026-08-12"
+}
