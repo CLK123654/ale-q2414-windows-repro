@@ -1,0 +1,7 @@
+return_code=1
+Traceback (most recent call last):
+  File "D:\a\ale-q2414-windows-repro-candidate\ale-q2414-windows-repro-candidate\implementation\build_delivery.py", line 135, in <module>
+    main()
+  File "D:\a\ale-q2414-windows-repro-candidate\ale-q2414-windows-repro-candidate\implementation\build_delivery.py", line 80, in main
+    raise ValueError("\u68c0\u7d22\u8bcd\u4e1a\u52a1\u952e\u7f3a\u5931\u6216\u91cd\u590d")
+ValueError: \u68c0\u7d22\u8bcd\u4e1a\u52a1\u952e\u7f3a\u5931\u6216\u91cd\u590d

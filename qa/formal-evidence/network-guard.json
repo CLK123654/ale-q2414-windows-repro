@@ -1,0 +1,14 @@
+[
+  {
+    "DisplayName": "q2414-python-no-external",
+    "Enabled": 1,
+    "Direction": 2,
+    "Action": 4
+  },
+  {
+    "DisplayName": "q2414-psql-no-internet",
+    "Enabled": 1,
+    "Direction": 2,
+    "Action": 4
+  }
+]

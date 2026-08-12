@@ -1,0 +1,97 @@
+{
+  "result": "PASS",
+  "commit_sha": "c41bda3fcdf0c358d3e4accbc8182077de32ecab",
+  "workflow_run_id": "31589236198",
+  "runner_image": "win25-vs2026",
+  "main_software": {
+    "name": "PostgreSQL Client",
+    "database": "PostgreSQL17",
+    "version": "psql (PostgreSQL) 17.10",
+    "executed": true
+  },
+  "clean_directory_count": 2,
+  "process_runs_per_directory": 2,
+  "clean_runs": [
+    {
+      "root_id": "clean directory a",
+      "process_index": 1,
+      "return_code": 0,
+      "primary_software_executed": true,
+      "input_unchanged": true,
+      "reference_full_match": true,
+      "generated_paths": [
+        "README.txt",
+        "results/index_summary.csv",
+        "results/queue_summary.json",
+        "results/search_queue.csv",
+        "results/search_review.csv",
+        "results/search_terms.csv",
+        "sql/solution.sql",
+        "tools/build_delivery.py"
+      ]
+    },
+    {
+      "root_id": "clean directory a",
+      "process_index": 2,
+      "return_code": 0,
+      "primary_software_executed": true,
+      "input_unchanged": true,
+      "reference_full_match": true,
+      "generated_paths": [
+        "README.txt",
+        "results/index_summary.csv",
+        "results/queue_summary.json",
+        "results/search_queue.csv",
+        "results/search_review.csv",
+        "results/search_terms.csv",
+        "sql/solution.sql",
+        "tools/build_delivery.py"
+      ]
+    },
+    {
+      "root_id": "clean directory b",
+      "process_index": 1,
+      "return_code": 0,
+      "primary_software_executed": true,
+      "input_unchanged": true,
+      "reference_full_match": true,
+      "generated_paths": [
+        "README.txt",
+        "results/index_summary.csv",
+        "results/queue_summary.json",
+        "results/search_queue.csv",
+        "results/search_review.csv",
+        "results/search_terms.csv",
+        "sql/solution.sql",
+        "tools/build_delivery.py"
+      ]
+    },
+    {
+      "root_id": "clean directory b",
+      "process_index": 2,
+      "return_code": 0,
+      "primary_software_executed": true,
+      "input_unchanged": true,
+      "reference_full_match": true,
+      "generated_paths": [
+        "README.txt",
+        "results/index_summary.csv",
+        "results/queue_summary.json",
+        "results/search_queue.csv",
+        "results/search_review.csv",
+        "results/search_terms.csv",
+        "sql/solution.sql",
+        "tools/build_delivery.py"
+      ]
+    }
+  ],
+  "positive_mutation": "PASS",
+  "negative_case": "PASS",
+  "reference_full_comparison": "PASS",
+  "formal_network": {
+    "python_outbound_blocked": true,
+    "psql_internet_blocked": true,
+    "loopback_only": true,
+    "external_services_used": false
+  }
+}

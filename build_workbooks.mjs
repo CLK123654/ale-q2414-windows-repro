@@ -94,6 +94,7 @@ addSheet(spec, '任务规格', [
   ['受控词查询', 'required_phrase使用phraseto_tsquery，concept_group只读取search_terms对应词组，excluded_term使用plainto_tsquery'],
   ['候选边界', '只有必要短语与同类词同时命中的事件进入search_review，不制作请求与全部事件的固定笛卡尔表'],
   ['关系条件', '文本候选逐行计算排除词、地域、严重度与日期条件，final_match为四项合取'],
+  ['值班交接边界', '文本候选与关系条件分别记录，接班人可从search_review.csv找到事件没有入队的具体原因'],
   ['队列排序', '通过条件的事件按ts_rank_cd、severity、occurred_at和incident_id稳定排序，并受result_limit约束'],
   ['命中片段', 'headline使用同一请求的短语与同类词查询生成，保留hit开始与结束标记'],
   ['词表说明', '受控词结果保存PostgreSQL规范化形式与事件命中数，业务键与输入词表一致'],
