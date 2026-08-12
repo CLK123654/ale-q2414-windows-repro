@@ -1,0 +1,4 @@
+request_id,queue_owner,required_phrase,concept_group,excluded_term,region,min_severity,since_utc,result_limit
+REQ-AUTH,identity-oncall,token replay,authentication,drill,eu-west,4,2026-08-01T00:00:00Z,3
+REQ-TLS,edge-oncall,certificate expiry,transport,test,eu-west,3,2026-08-01T00:00:00Z,3
+REQ-CACHE,catalog-oncall,cache stampede,caching,exercise,ap-south,3,2026-08-01T00:00:00Z,2

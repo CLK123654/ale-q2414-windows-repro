@@ -1,0 +1,11 @@
+1. 在PostgreSQL Client中装载incidents.csv、search_requests.csv和search_terms.csv，建立主键与词组引用关系。
+
+2. 建立事件的generated stored tsvector，分别给title、tags和body设置A、B、D权重，并在该列创建GIN索引。
+
+3. 按request_id聚合对应concept_group的受控词，用phraseto_tsquery处理必要短语，用plainto_tsquery处理排除词。
+
+4. 让全文查询先形成文本候选，再在SQL中计算exclusion_clear、region_ok、severity_ok、time_ok和final_match。
+
+5. 对final_match记录使用ts_rank_cd计算相关度，按请求分区生成稳定顺序，并用同一查询生成ts_headline片段。
+
+6. 导出值班队列、候选复核、受控词归一、GIN索引定义和请求摘要，确认各请求都有可交接的处理结果。
